@@ -3,20 +3,24 @@ project:
   output-dir: docs
 
 website:
-  title: "snowAndFlow_Blog"
+  title: "The Snow & Flow"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: snow-report.qmd
+        text: Snow Report
+      - href: stream-report.qmd
+        text: Fishing Report
+      - href: about.qmd
+        text: About
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-    toc: true
+    toc: true 
+    anchor-sctions: false
 
 editor: visual
 

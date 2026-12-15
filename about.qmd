@@ -1,9 +1,22 @@
 ---
-title: "About"
+title: "Drew Milam"
+image: images/drew.jpeg
+
+about:
+  template: trestles
+  image-shape: rectangle
+  image-width: 15em
+  links:
+    - text: Email
+      href: mailto:thesnowandflow@gmail.com
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/andrewmilam090/
+    - text: GitHub
+      href: https://www.github.com/drewmil
 ---
 
-About this site
+## About Me
 
-```{r}
-1 + 1
-```
+I'm a recreational skier and fly fisher here in Colorado. I built an information management background in accounting before deciding I wanted to work with more interesting data and went back to school. I am currently a grad student at CSU getting my Proffesional Science Masters in Water Resources. Aside from my outdoor hobbies, I really enjoy tracing weather patterns, tracking streamflows, and documenting my days on the water. I built this site to store all that in one place and create an easy way for others to see. 
+
+---

@@ -1,11 +1,37 @@
+# WELCOME TO THE S&F
+
+Daily (sort of...) updates from your Colorado ski resorts and streams.
+
+You probably don't want to check weather forecasts, snowfall totals, or streamflows at every resort or on every river, every day. I do.
+
+Let me show you what I've learned.
+
+------------------------------------------------------------------------
+
+## Your Snow Report
+
+Did I wake up in time to inform your trip?
+
+Find out here here.
+
+[Explore the Snow Report -\>](snow-report.qmd)
+
+------------------------------------------------------------------------
+
+![](images/abay25.jpeg){fig-align="center"}
+
 ---
-title: "The Snow & Flow"
----
 
-This is a Quarto website.
+## Your Fishing Report
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Did I fish your stream recently? Probably not.
 
-```{r}
-1 + 1
-```
+But you can still check stream flows here.
+
+[Explore the Fishing Report -\>](stream-report.qmd)
+
+------------------------------------------------------------------------
+
+![](images/stream.jpg){fig-align="center"}
+
+*The Snow & Flow*

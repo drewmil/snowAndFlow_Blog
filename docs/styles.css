@@ -1,1 +1,125 @@
 /* css styles */
+
+/* =================================
+   THE SNOW & FLOW
+   Main Website Styling
+================================= */
+
+/* 1. Overall website appearance */
+
+body {
+  background-color: #F2EFE6;
+  color: #343832;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* 2. Main content area */
+
+#quarto-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* 3. Main headings */
+
+h1, h2, h3 {
+  color: #343832;
+  font-family: Georgia, serif;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  border-bottom: 1px solid #A99B7C;
+  padding-bottom: 8px;
+}
+
+/* 4. Links */
+
+a {
+  color: #52665A;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #A65F42;
+  text-decoration: underline;
+}
+
+/* 5. Horizontal dividers */
+
+hr {
+  border-color: #A99B7C;
+  opacity: 0.7;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+  background-color: #52665A !important;
+  border-bottom: 3px solid #A99B7C;
+}
+
+/* Website title */
+.navbar .navbar-brand {
+  color: #FFFFFF !important;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Navigation links */
+.navbar .nav-link {
+  color: #FFFFFF !important;
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+/* Hover effect */
+.navbar .nav-link:hover {
+  color: #D6C9AD !important;
+}
+
+/* Active page */
+.navbar .nav-link.active {
+  color: #D6C9AD !important;
+}
+
+/* Fishing journal photos */
+.quarto-figure {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.quarto-figure img {
+  border-radius: 3px;
+  border: 2px solid #000000;
+  text-align: center;
+}
+
+.figure-caption {
+  text-align: center !important;
+  width: 100%;
+  color: #000000;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* About page paragraph formatting */
+.about-entity p,
+.about-contents p {
+  font-weight: normal !important;
+}

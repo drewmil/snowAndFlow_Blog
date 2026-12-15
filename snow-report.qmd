@@ -1,0 +1,77 @@
+---
+title: "The Snow Report"
+subtitle: "Is it Deep???"
+---
+
+*Data provided by The USDA Natural Resources Conservation Service (NRCS)*
+
+------------------------------------------------------------------------
+
+## Snow Report
+
+*December 15th, 2026*
+
+Welcome back folks! We've had a fairly active pattern in Colorado recently as we've seen a northwestern flow more characteristic of a La Nina winter rather than the El Nino we're in. The PNW has been getting pounded, and that system is sending waves of cold and precipitation into the inter mountain. This flow has been favoring the central to northern mountains of Colorado with Steamboat and the I-70 corridor receiving most of the precip. The southern mountains have been largely out of the flow after a hefty start to the season. Models predict the flow to eventually move back south, but we'll take the snow up north for now. Steamboat has seen 2ft in the past week, with six fresh inches over night. Summit county has been doing well with six to eight inches over the past couple nights. Snow has been making it further west than expected as well, with Aspen Snowmass and Beaver Creek benefiting from the pattern. This current northwest flow looks set to continue through Christmas, so if you can bear the colder temps, get out and enjoy some freshies while its here!
+
+**Resort Update:**
+
+Steamboat -\> 26 of 184 trails
+
+Vail -\> 96 of 277 trails
+
+Aspen/Snowmass -\> 2,392 of 5,665 acres
+
+Beaver Creek -\> 33 of 182 trails
+
+Copper Mountain -\> 31 of 157 trails
+
+Breckenridge -\> 38 of 226 trails
+
+Keystone -\> 29 of 144 trails
+
+Eldora -\> 15 of 67 trails \*\*Corana lift open!!
+
+A-Basin -\> 8 of 147 trails **East wall not open :(
+
+Loveland -\> 12 trails
+
+Winter Park -\> 29 of 171 trails
+
+Monarch -\> 7 of 9 lifts
+
+Telluride -\> 15 of 149 trails
+
+Silverton -\> Previously buried, still doing well
+
+Wolf Creeek -\> 100% Open!!
+
+------------------------------------------------------------------------
+
+## Resort Map
+
+```{r}
+#| echo: false
+#| message: false
+
+library(leaflet)
+library(dplyr)
+library(magrittr)
+
+source('resort_map.R')
+
+resort_map
+```
+
+------------------------------------------------------------------------
+
+## Resort Details
+
+*Coming soon...*
+
+------------------------------------------------------------------------
+
+## Previous Reports
+
+------------------------------------------------------------------------
+
+*The Snow & Flow*
